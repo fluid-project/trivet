@@ -33,7 +33,7 @@
 	"dependencies": {
 		"@11ty/eleventy": "^3.0.0",
 		"@11ty/eleventy-navigation": "^1.0.0",
-		"@11ty/eleventy-plugin-rss": "^3.0.0",
+		"@11ty/eleventy-plugin-rss": "^4.0.0",
 		"@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
 		"@11ty/font-awesome": "^2.0.0",
 		"eleventy-plugin-fluid": "^3.0.0",
