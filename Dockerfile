@@ -1,4 +1,4 @@
-FROM node:26.13-alpine3.23 AS builder
+FROM node:26.14-alpine3.23 AS builder
 
 WORKDIR /app
 
@@ -12,6 +12,6 @@ COPY . ./
 
 RUN npm run build
 
-FROM nginx:1.31.9-alpine
+FROM nginx:1.31.11-alpine
 
 COPY --from=builder /app/_site /usr/share/nginx/html
